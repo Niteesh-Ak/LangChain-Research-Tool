@@ -1,0 +1,10 @@
+langchain 
+langchain-core
+langchain-google-genai
+google-generativeai
+chromadb
+streamlit
+pypdf
+python-docx
+python-dotenv
+tiktoken
